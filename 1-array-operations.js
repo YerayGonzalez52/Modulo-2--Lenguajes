@@ -98,3 +98,39 @@ function isBookRead(books, titleToSearch) {
 console.log(isBookRead(books, "Devastación")); // true
 console.log(isBookRead(books, "Canción de hielo y fuego")); // false
 console.log(isBookRead(books, "Los Pilares de la Tierra")); // false
+
+
+
+
+
+class SlotMachine {
+  constructor(){
+    this.coins = 0;
+  }
+  play(){
+    this.coins++;
+    
+    const roulletes = Array.from({ length: 3 }, () => Math.random() < 0.5);
+
+    if(roulletes.every(Boolean)){
+      console.log(`Congratulations!!!. You won ${this.coins} coins!!`);
+      this.coins = 0;
+    }
+    else{
+      console.log("Good luck next time!!");
+    }
+  }
+}
+
+
+const machine1 = new SlotMachine();
+
+
+machine1.play(); 
+machine1.play(); 
+machine1.play(); 
+machine1.play(); 
+machine1.play(); 
+machine1.play(); 
+
+

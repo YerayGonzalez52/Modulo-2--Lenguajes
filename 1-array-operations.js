@@ -75,13 +75,11 @@ console.log(merge(a, b))
 
 
 
-
 const books = [
   { title: "Harry Potter y la piedra filosofal", isRead: true },
   { title: "Canción de hielo y fuego", isRead: false },
   { title: "Devastación", isRead: true },
 ];
-
 
 function isBookRead(books, titleToSearch) {
   for (let i = 0; i < books.length; i++){
@@ -95,9 +93,11 @@ function isBookRead(books, titleToSearch) {
     return false;
 }
 
+
 console.log(isBookRead(books, "Devastación")); // true
 console.log(isBookRead(books, "Canción de hielo y fuego")); // false
 console.log(isBookRead(books, "Los Pilares de la Tierra")); // false
+
 
 
 
@@ -132,5 +132,3 @@ machine1.play();
 machine1.play(); 
 machine1.play(); 
 machine1.play(); 
-
-

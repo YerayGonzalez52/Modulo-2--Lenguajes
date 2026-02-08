@@ -15,12 +15,16 @@ const b = {
 };
 
 
+// 1. Array operations
 
+// Head
 
 
 const head = ([first]) => first;
 
 console.log(head(names));
+
+// Tail
 
 
 const tail = ([, ...rest]) => rest;
@@ -28,31 +32,33 @@ const tail = ([, ...rest]) => rest;
 
 console.log(tail(names));
 
-
+// Init
 
 const init = (arr) => arr.slice(0, -1);
 
 console.log(init(names));
 
+// Last
 
 const last = (arr) => arr.at(-1);
 
 console.log(last(names));
 
+// 2. Concat
+
 const concat = (a, b) => [...a, ...b];
 
 console.log(concat(names, numers))
 
+// 2. Concat Opcional
 
 const betterConcat = (a, b, ...others) => [...a, ...b, ...others.flat()];
 
 console.log(betterConcat(names, numers, colors))
 
+// 3. Clone Merge
 
-
-
-
-
+// Clone
 
 function clone(source) {
     const newObj = {...source};
@@ -63,7 +69,7 @@ const copy = clone(a);
 
 console.log(copy);
 
-
+// Merge
 
 function merge(source, target) {
   const mergeObj = {...target, ...source};
@@ -74,36 +80,14 @@ console.log(merge(a, b))
 
 
 
+// 4. Read Books
 
-const books = [
-  { title: "Harry Potter y la piedra filosofal", isRead: true },
-  { title: "Canción de hielo y fuego", isRead: false },
-  { title: "Devastación", isRead: true },
-];
-
-function isBookRead(books, titleToSearch) {
-  for (let i = 0; i < books.length; i++){
-    if(books[i].title === titleToSearch){
-      if(books[i].isRead){
-        return true;
-      }
-      return false;
-    }
-  }
-    return false;
-}
+// Read books se encuenta en el archivo "4-read-books.ts"
 
 
-console.log(isBookRead(books, "Devastación")); // true
-console.log(isBookRead(books, "Canción de hielo y fuego")); // false
-console.log(isBookRead(books, "Los Pilares de la Tierra")); // false
+// 5. Slot Machine
 
-
-
-
-
-
-class SlotMachine {
+class SlotMachine{
   constructor(){
     this.coins = 0;
   }
